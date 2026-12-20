@@ -1,0 +1,57 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strata — AI Consulting & Engineering</title>
+<meta name="description" content="Strata helps teams choose promising AI projects, build custom tools and automate everyday workflows.">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+<symbol id="mark" viewBox="0 0 40 36"><path fill="currentColor" stroke="none" d="M0 34 17 2h8L8 34zm12 0L29 2h8L20 34zm12 0 9-17 5 9-4 8z"/></symbol>
+</defs></svg>
+<div class="intro" id="home">
+<header class="wrap">
+<a class="brand" href="#home"><svg><use href="#mark"/></svg>Strata</a>
+<nav id="navigation"><a href="#services">Services</a><a href="#approach">Our approach</a><a href="#about">About</a><a href="#faq">FAQ</a></nav>
+<button class="pill dark contact">Let’s talk <svg><use href="#arrow"/></svg></button>
+<button class="menu" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation"></button>
+</header>
+<main class="hero wrap">
+<div class="copy">
+<div class="label">AI Consulting & Engineering</div>
+<h1>Practical AI.<br><span>Real impact.</span></h1>
+<p>We help businesses turn AI opportunities into working solutions, from strategy to deployment.</p>
+<div class="actions"><button class="pill contact">Book a discovery call <svg><use href="#arrow"/></svg></button>
+<a href="#services">Explore services <svg viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a></div>
+</div>
+<div class="visual"><canvas aria-hidden="true"></canvas></div>
+<button id="motion" aria-label="Pause animation"><i></i></button>
+</main>
+</div>
+<section class="wrap" id="services">
+<div class="label">Our services</div><h2>How we help</h2>
+<div class="cards">
+<button data-service="0"><svg class="art" viewBox="0 0 72 72"></svg><svg class="open"><use href="#arrow"/></svg><strong>AI strategy</strong>Find where AI can save time or improve decisions and choose what to build first.</button>
+<button data-service="1"><svg class="art" viewBox="0 0 72 72"></svg><svg class="open"><use href="#arrow"/></svg><strong>Custom AI solutions</strong>Build assistants and search tools that work with your data and software.</button>
+<button data-service="2"><svg class="art" viewBox="0 0 72 72"></svg><svg class="open"><use href="#arrow"/></svg><strong>Workflow automation</strong>Connect your systems and automate repetitive tasks with human review where it matters.</button>
+</div>
+</section>
+<div class="tint"><section class="wrap split" id="approach"><div><div class="label">Our approach</div><h2>From idea to rollout</h2></div>
+<div class="steps">
+<article><h3>Discover</h3>We walk through a real task with your team and agree on a measure of success, such as time per request.</article>
+<article><h3>Test a pilot</h3>We build a small prototype and compare it with your current process using representative examples.</article>
+<article><h3>Deploy and refine</h3>We integrate the tool, train your team and track quality and costs as usage grows.</article></div></section></div>
+<section class="wrap split" id="about"><div><div class="label">About Strata</div><h2>Who we are</h2></div><div>Strata is an AI consultancy that brings business strategy and software engineering together. We work directly with the people who use your tools, from the first workshop through launch.<p>Our goal is for your team to understand how the system works, where it can fail and how to maintain it.</p></div></section>
+<section class="wrap split" id="faq"><div><div class="label">FAQ</div><h2>Common questions</h2></div><div>
+<details><summary>Do we need an AI strategy to get started?</summary>Bring a process that frustrates your team. We’ll explore what makes it difficult and whether AI could help.</details>
+<details><summary>Can you work with our existing tools?</summary>Yes. We review the integrations, permissions and data formats your systems support before recommending an approach.</details>
+<details><summary>How much does a project cost?</summary>Pricing depends on scope, data preparation and integrations. After discovery, we outline the work, project fees and expected running costs for your review.</details>
+<details><summary>What happens on the discovery call?</summary>We discuss your goals, walk through a workflow and identify a possible next step. No technical preparation is needed.</details></div></section>
+<footer><div class="wrap"><h2>Let’s talk AI.</h2><button class="pill dark contact">Book a discovery call <svg><use href="#arrow"/></svg></button></div></footer>
+<dialog><button class="close" aria-label="Close">×</button><div class="label">Strata</div><h2 id="title"></h2><p id="description"></p><button class="pill" id="next">Book a discovery call</button>
+<form><label>Your name<input required name="person" autocomplete="name" maxlength="80"></label><label>What would you like to explore?<textarea required name="project" rows="3" maxlength="800"></textarea></label><button class="pill">Open email draft <svg><use href="#arrow"/></svg></button><small>Send the draft to hello@strata.example to request a call.</small></form></dialog>
+</body></html>
