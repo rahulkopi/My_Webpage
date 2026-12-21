@@ -87,3 +87,8 @@ section{padding:50px 0}footer .wrap{align-items:start;flex-direction:column;gap:
 @media(max-width:350px){.actions{flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
 
+#about h2{margin-bottom:18px}
+.profile-link{display:inline-flex;align-items:center;gap:8px;color:var(--blue);font-weight:600;font-size:16px}
+.profile-link:hover{text-decoration:underline;text-underline-offset:4px}
+.profile-link svg{width:16px;height:16px}
+@media(max-width:800px){.profile-link{margin-bottom:24px}}
